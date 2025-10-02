@@ -1,0 +1,170 @@
+/* Q#: Reset margins for all elements */
+* {
+  margin: 0;
+}
+
+/* Q#: Ensure HTML5 semantic elements display as block (for old browsers) */
+header, nav, footer, main, section, article {
+  display: block;
+}
+
+/* Q#: Style the body element */
+body {
+  color: #333; /* text color */
+  background: url("../assets/images/dark-wood3.jpg") no-repeat center top fixed;
+  background-size: cover;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+/* Q#: Style div.container */
+.container {
+  width: 950px; /* or use max-width: 1300px */
+  margin: 5px auto; /* centers container */
+  background-color: #fff;
+}
+
+/* Q#: Style the content class */
+.content {
+  line-height: 1.4em;
+  padding: 10px;
+}
+
+/* Q#: Style header, nav, and footer */
+header, nav, footer {
+  background-color: #333;
+  color: #fff;
+  padding: 10px;
+}
+
+/* Q#: Style ul inside nav */
+nav ul {
+  margin: 0;
+  padding: 5px;
+  list-style: none;
+}
+
+/* Q#: Style li inside nav (main navigation) */
+nav ul li {
+  display: inline-block;
+  margin-right: 40px;
+  text-transform: uppercase;
+}
+
+/* Q#: Style links inside nav */
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Q#: Add pseudo classes for nav links */
+nav ul li a:link {
+  color: #fff;
+}
+nav ul li a:visited {
+  color: #ccc;
+}
+nav ul li a:hover {
+  color: yellow;
+}
+nav ul li a:active {
+  color: red;
+}
+
+/* Q#: Style any anchor <a> element */
+a {
+  color: blue;
+  text-decoration: none;
+}
+
+/* Q#: Style headings h1, h2, h3 */
+h1, h2, h3 {
+  margin: 10px;
+  text-transform: uppercase;
+  color: #444;
+}
+
+/* Q#: Style custom class .img-centre */
+.img-centre {
+  display: block; /* makes img block-level */
+  margin: 5px auto; /* centers image */
+  padding: 2px;
+}
+
+/* Q#: Style audio and video */
+video, audio {
+  display: block;
+  margin: 10px auto;
+}
+
+/* Q#: Style tables */
+table {
+  width: 800px;
+  margin: 10px auto;
+  border-collapse: collapse;
+}
+
+/* Q#: Style table cells */
+td, th {
+  border: 1px solid #333;
+  padding: 2px 5px;
+  background-color: #f2f2f2;
+}
+
+/* Q#: Style th and tfoot td */
+th, tfoot td {
+  text-transform: uppercase;
+  background-color: #333;
+  color: #fff;
+}
+
+/* Q#: Style definition terms */
+dt {
+  font-weight: bold;
+}
+
+/* Q#: Style footer */
+footer {
+  font-size: 80%;
+  text-align: center;
+  padding: 1px 0;
+}
+
+/* Q#: Style iframe */
+iframe {
+  display: block;
+  margin: 10px auto;
+}
+
+/* Q#: Style fieldset */
+fieldset {
+  width: 500px;
+  margin: 20px auto;
+  border: 1px solid #666;
+  background-color: #f9f9f9;
+}
+
+/* Q#: Style legend */
+legend {
+  font-style: italic;
+  color: #fff;
+  background-color: #333;
+  margin: 0 10px;
+  padding: 0 5px;
+  border-radius: 5px;
+}
+
+/* Q#: Style submit button */
+input[type="submit"] {
+  border: 1px solid #333;
+  padding: 5px;
+  background-color: #333;
+  color: #fff;
+}
+
+/* Q#: Style submit button hover */
+input[type="submit"]:hover {
+  background-color: #555;
+  color: yellow;
+  cursor: pointer;
+}
